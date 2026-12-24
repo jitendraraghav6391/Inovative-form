@@ -1,0 +1,50 @@
+{
+  "version": "v1",
+  "trained_on": "SYNTHETIC",
+  "date": "2026-12-24",
+  "model": "Linear Regression",
+  "targets": [
+    "Particle_size_nm",
+    "PDI",
+    "EE_pct",
+    "Release_24h_pct"
+  ],
+  "ranges": {
+    "Drug_conc_mg_mL": [
+      1.0492579795116472,
+      9.987485635107243
+    ],
+    "Polymer_conc_mg_mL": [
+      10.02074976662822,
+      49.7417198714739
+    ],
+    "Surfactant_conc_pct": [
+      0.2247992395292906,
+      1.9904631480830446
+    ],
+    "Stirring_speed_rpm": [
+      500.0,
+      2000.0
+    ],
+    "Temperature_C": [
+      20.03321415349601,
+      39.940693156751465
+    ]
+  },
+  "categories": {
+    "Polymer_type": [
+      "PCL",
+      "PLA",
+      "PLGA"
+    ],
+    "Surfactant_type": [
+      "PVA",
+      "Poloxamer188",
+      "Tween80"
+    ],
+    "Prep_method": [
+      "emulsion_evaporation",
+      "nanoprecipitation"
+    ]
+  }
+}
